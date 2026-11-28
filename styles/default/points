@@ -1049,7 +1049,7 @@ geological=*
 advertising=* {name '${name} (${advertising}) [advertising]' | '(${advertising}) [advertising]' ; addlabel '${website}' | '${phone}' | '${operator}'} [0x3200 resolution 24]
 abandoned=* & abandoned!=no [0x0b00 resolution 24]
 is_in=* {name '${name} (${is_in}) [is_in]'} [0x0b00 resolution 24 default_name 'is_in'] #should't this be at the end?
-addr:street=* & addr:housenumber=* {addlabel '${addr:street} #${sddr:housenumber}'} 
+addr:housenumber=* {name '#${addr:housenumber}'}  [0x11708 resolution 24] #addr:street=* & a
 
 include 'inc/name';
 <finalize>
