@@ -1,7 +1,7 @@
-; ChihuOSM.typ
-; Longueur: 8485 octets
-; Fichier TYP compilé     23/11/2026     13:14:43
-; Décompilé le 11/23/2026 à 13:57:19
+; ChihuOSMv23.typ
+; Longueur: 8527 octets
+; Fichier TYP compilé     28/11/2026     09:45:35
+; Décompilé le 11/28/2026 à 11:25:46
 
 [_id]
 ProductCode=1
@@ -14,7 +14,7 @@ CodePage=1252
 Based on CFMaster.TYP and jbm.typ
 Thank you!
 https://wiki.openstreetmap.org/wiki/Mkgmap/help/typ_compile
-v22
+v23
 [End]
 
 
@@ -2153,6 +2153,27 @@ DayXpm="6 6 5 1"   Colormode=16
 "#	c #F8FCF8"
 "%	c #000000"
 "?	c #00C800"
+"  	c none"
+"  ##  "
+" #%%# "
+"#%??%#"
+"#%?!%#"
+" #%%# "
+"  ##  "
+;123456
+[end]
+
+
+[_point]
+Type=0x11708
+;GRMN_TYPE: User Customizable Points/CUSTOMIZABLE_POINT_73/User customizable point type/Non NT, NT
+String1=0x01,
+ExtendedLabels=N
+DayXpm="6 6 5 1"   Colormode=16
+"!	c #A00000"
+"#	c #F8FCF8"
+"%	c #000000"
+"?	c #C80000"
 "  	c none"
 "  ##  "
 " #%%# "
