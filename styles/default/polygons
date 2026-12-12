@@ -170,7 +170,10 @@ place=hamlet
 	{name '${name} {${alt_name}} [hamlet]' | '${name} [hamlet]' | '[hamlet]' ; addlabel '${residential}' | '${phone}' | '${website}' | '${operator}'} 
 	[0x02 resolution 24]
 place=allotments 
-	{name '${name} {${alt_name}} [allotments]' | '${allotments} [allotments]' | '[hamlet]' ; addlabel '${residential}' | '${phone}' | '${website}' | '${operator}'} 
+	{name '${name} {${alt_name}} [allotments]' | '${name} [allotments]' | '${allotments} [allotments]' | '[allotments]' ; addlabel '${residential}' | '${phone}' | '${website}' | '${operator}'} 
+	[0x02 resolution 24]
+place=region & name!='Contiguous United States'
+	{name '${name} {${alt_name}} (${region:type}) [region]' | '${name} {${alt_name}} [region]' | '${name} (${region:type}) [region]' | '${name} [region]' | '(${region:type}) [region]' | '[region]' ; addlabel '${residential}' | '${phone}' | '${website}' | '${operator}'} 
 	[0x02 resolution 24]
 
 #shop=* {add name='${shop|subst:"_=> "}'} [0x08 resolution 22-24]

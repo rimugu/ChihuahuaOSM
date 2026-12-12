@@ -197,7 +197,10 @@ place=hamlet
 	{name '${name} {${alt_name}} (${population} pop) [hamlet]' | '${name} {${alt_name}} [hamlet]' | '${name} (${population} pop) [hamlet]' |  '${name} [hamlet]' | '[hamlet]'
 	; addlabel '${population}' } [0x0b00 resolution 24]
 place=allotments 
-	{name '${name} {${alt_name}} [allotments]' | '${name} [hamlet]' | '[allotments]'
+	{name '${name} {${alt_name}} [allotments]' | '${name} [allotments]' | '[allotments]'
+	; addlabel '${population}' } [0x0b00 resolution 24]
+place=region 
+	{name '${name} (${region:type}) {${alt_name}} [region]' | '${name} {${alt_name}} [region]' | '${name} (${region:type}) [region]' | '${name} [region]' | '(${region:type}) [region]' | '[region]'
 	; addlabel '${population}' } [0x0b00 resolution 24]
 	
 place=farm 
